@@ -1,0 +1,1344 @@
+@media screen and (max-width: 1229px) {
+    .burger {
+        padding-left: 10px;
+    }
+    .contact {
+        padding-right: 10px;
+    }
+    .projects {
+        padding: 0 10px;
+    }
+    .images {
+        padding: 0 10px;
+    }
+    .imag img {
+        width: 423px;
+        height: 260px;
+    }
+    .img img {
+        width: 133px;
+        height: 105px;
+        margin-right: 8px;
+    }
+    .info-h3 {
+        font-size: 22px;
+        padding-bottom: 1px;
+    }
+    .info-text {
+        max-width: 436px;
+        padding: 34px 0;
+        font-size: 17px;
+    }
+    .circle {
+        width: 98px;
+        height: 98px;
+        font-size: 16px;
+        padding-top: 41px;
+        margin: 0 53px 50px 0;
+    }
+    .button {
+        padding: 16px 63px;
+    }
+    .buton .second-button {
+        font-size: 14px;
+        padding: 16px 52px;
+    }
+    .h2.adaptive-h2-build {
+        padding-bottom: 0;
+    }
+    .h3 {
+        font-size: 16px;
+        padding-bottom: 12px;
+    }
+    .block-p {
+        max-width: 232px;
+        font-size: 13px;
+    }
+    .item-first {
+        bottom: -144px;
+        left: 115px;
+    }
+    .item-second {
+        position: relative;
+        top: 358px;
+        left: 138px;
+    }
+    .item-third {
+        position: absolute;
+        bottom: 300px;
+        right: 51px;
+    }
+    .item-four {
+        top: -238px;
+        right: 54px;
+    }
+    .item-five {
+        top: -118px;
+        right: 242px;
+    }
+
+    .imag-house img {
+        margin-bottom: 100px;
+        width: 452px;
+        height: 346px;
+    }
+    .blocks, .imag-house, .block-second {
+        display: flex;
+    }
+    .steps {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 102px;
+    }
+    .step {
+        position: relative;
+        display: flex;
+        padding-left: 85px;        
+        box-sizing: border-box;
+    }
+    .step-svg svg {
+        left: 20px;                
+    }
+    .step-number {
+        left: 1px;
+    }
+    .h3.step-info-h3 {
+        font-size: 17px;
+    }
+    .photo-image img {
+        width: 411px;
+        height: 257px;
+        display: block;
+    }
+    .description {
+        width: 120%;
+    }
+    .p {
+        font-size: 11px;
+    }
+    .payment {
+        font-size: 14px;
+    }
+    .guarantee, .insurance {
+        margin: 0 24px 59px;
+    }
+    .form-pfoto img {
+        width: 386px;
+        height: 256px;
+        padding-left: 10px;
+    }
+    .h2.form-h2 {
+        font-size: 28px;
+    }
+    .main-input {
+        padding: 15px 108px 16px 26px;
+        font-size: 17px;
+    }
+    .button.form-button {
+        margin-bottom: 30px;
+        padding: 13px 83px;
+        font-size: 16px;
+    }
+    .map {
+        display: flex;
+        padding-top: 0;
+
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+    }
+    .h2.map-h2 {
+        text-align: center;
+    }
+    .map-text {
+        max-width: 291px;
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .addres {
+        padding-left: 10px;
+    }
+}
+
+@media screen and (max-width: 1023px) { 
+    .burger {
+        width: 31%;
+        height: 100%;
+    }
+    
+    .projects {
+        padding: 0 10px;
+    }
+    .images {
+        padding: 0 10px;
+    }
+    .imag img {
+        width: 346px;
+        height: 206px;
+    }
+    .img img {
+        width: 108px;
+        height: 83px;
+        margin-right: 8px;
+    }
+    .info-h3 {
+        font-size: 19px;
+        padding-bottom: 1px;
+    }
+    .info-text {
+        max-width: 373px;
+        padding: 34px 0;
+        font-size: 15px;
+    }
+    .circle {
+        width: 98px;
+        height: 98px;
+        font-size: 16px;
+        padding-top: 41px;
+        margin: 0 30px 50px 0;
+    }
+    .button {
+        padding: 16px 63px;
+    }
+    .buton .second-button {
+        font-size: 14px;
+        padding: 16px 52px;
+    }
+    .h2.adaptive-h2-build {
+        padding-bottom: 0;
+    }
+    .blocks, .imag-house, .block-second {
+        display: flex;
+    }
+    .block-p {
+        max-width: 232px;
+        font-size: 14px;
+    }
+    .item-first {
+        bottom: -137px;
+        left: 65px;
+    }
+    .item-second {
+        top: 318px;
+        left: 87px;
+    }
+    .item-third {
+        bottom: 255px;
+        right: 0px;
+    }
+    .item-four {
+        top: -221px;
+        right: -21px;
+    }
+    .item-five {
+        top: -118px;
+        right: 167px;
+    }
+    .imag-house img {
+        margin-bottom: 100px;
+        width: 379px;
+        height: 288px;
+    }
+    .steps {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 102px;
+    }
+    .step {
+        position: relative;
+        display: flex;
+        padding-left: 85px;        
+        box-sizing: border-box;
+    }
+    .step-svg svg {
+        left: 20px;                
+    }
+    .step-number {
+        left: 1px;
+    }
+    .h3.step-info-h3 {
+        font-size: 17px;
+    }
+    .photo-image img {
+        width: 307px;
+        height: 228px;
+        display: block;
+    }
+    .description {
+        width: 104%;
+    }
+    .p {
+        font-size: 11px;
+    }
+    .guarantee, .insurance {
+        margin: 0 24px 59px;
+    }
+    .form-pfoto img {
+        width: 386px;
+        height: 256px;
+        padding-left: 10px;
+    }
+    .h2.form-h2 {
+        font-size: 28px;
+    }
+    .main-input {
+        padding: 15px 108px 16px 26px;
+        font-size: 17px;
+    }
+    .button.form-button {
+        margin-bottom: 30px;
+        padding: 13px 83px;
+        font-size: 16px;
+    }
+    .map {
+        display: flex;
+        padding-top: 0;
+
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+    }
+    .h2.map-h2 {
+        text-align: center;
+    }
+    .map-text {
+        max-width: 291px;
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .addres {
+        padding-left: 10px;
+    }
+   
+}
+    
+@media screen and (max-width: 855px) {
+    .section-main .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .scroll {
+        position: relative;
+        top: 373px;
+        left: -274px;
+    } 
+    .section-h1 {
+        font-size: 38px;   
+    }
+    .mesengers {
+        justify-self: end;
+        display: flex;
+        flex-direction: row;
+        padding-top: 51px;
+    }
+    .instagram {
+        padding-right: 30px;
+    }
+    .mesengers.footer-mesengers .instagram {
+        padding-right: 0;
+    }
+    .h2.h2-projects {
+        padding-bottom: 50px;
+        text-align: center;
+    }
+    .h2 {
+        padding: 31px 0 0;
+        font-size: 30px;
+    }
+    .first-project {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 90px;
+    }
+    .second-project {
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .imag img {
+       width: 435px;
+       height: 268px;
+    }
+    .info-adaptive-h3 {
+        display: flex;
+        font-size: 20px;
+        color: #ffffff;
+        font-family: 'MuseoSansCyrl', sans-serif;
+        padding-bottom: 26px;
+    }
+    .img img {
+        width: 133px;
+        height: 95px;
+        margin-right: 12px;
+    }
+    .info-h3 {
+        display: none;
+    }
+    .info-text {
+        max-width: 445px;
+        font-size: 15px;
+        line-height: 19px;
+        padding: 30px 0;
+    }
+    .circle {
+        width: 85px;
+        height: 85px;
+        border-radius: 42px;
+        margin: 0 63px 40px 0;
+        padding-top: 35px;
+        font-size: 15px;
+    } 
+    .buton .second-button {
+        font-size: 15px;
+        padding: 18px 38px;
+    }
+    .button {
+        padding: 16px 58px;
+    }
+    .h2.adaptive-h2-build {
+        padding: 61px 0 43px;
+    }
+    .adaptive-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .h3 {
+        font-size: 14px;
+    }
+    .block-p {
+        max-width: 175px;
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .block-first {
+        position: relative;
+        top: 2px;
+        right: 166px;
+    }
+    .imag-house img {
+        margin-bottom: 100px;
+        width: 355px;
+        height: 266px;
+    }
+    .blocks, .imag-house, .block-second {
+        display: flex;
+    }
+    .item-first {
+        bottom: -127px;
+        left: -97px;
+    }
+    .item-second {
+        position: relative;
+        top: 294px;
+        left: -72px;
+    }
+    .item-third {
+        position: absolute;
+        bottom: 233px;
+        right: -372px;
+    }
+    .item-four {
+        top: -208px;
+        right: -393px;
+    }
+    .item-five {
+        top: -118px;
+        right: -216px;
+    }
+    .steps {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .photo-image img {
+        width: 278px;
+        height: 224px;
+    }
+    .description {
+        background: #313139;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 103%;
+    }
+    .left-h3 {
+        font-size: 12px;
+    }
+    .p {
+        font-size: 9px;
+    }
+    .adaptive-h2-guarantees {
+        text-align: center;
+        line-height: 40px;
+        padding: 90px 0 50px;
+    }
+    .payment {
+        font-size: 11px;
+    }
+    .guarantees {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    .guarantee, .insurance {
+        padding: 20px 14px;
+        margin: 0 22px 20px 0;
+        width: 324px;
+    }
+    .block-circle {
+        width: 107px;
+        height: 107px
+    }
+    .block-circle svg {
+        top: 29px;
+        right: 23px;
+        width: 54px;
+        height: 52px;
+        
+    }
+    .block .block-info {
+        max-width: 214px;
+    }
+    .p-info {
+        font-size: 12px;
+        line-height: 19px;
+    }
+    .form-pfoto {
+        display: none;
+    }
+    .h2.form-h2 {
+        text-align: center;
+        padding-bottom: 33px;
+        line-height: 40px;
+    }
+    .main-input {
+        padding: 18px 0 16px 21px;
+        font-size: 18px;
+        margin-bottom: 20px;
+        width: 433px;
+    }
+    .button.form-button {
+        padding: 18px 64px;
+    }
+    .checkbox-text {
+        font-size: 14px;
+        line-height: 18px;
+        max-width: 437px;
+    }
+    .map {
+        display: flex;
+        padding-top: 0;
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+    }
+    .h2.map-h2 {
+        text-align: center;
+    }
+    .map-text {
+        max-width: 291px;
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .button.map-button {
+        padding: 19px 102px;
+    }
+    .popup-form {
+        background-image: url(../images/popupFon.png);
+        background-repeat: no-repeat;
+        background-size: 500px;
+    }
+    .popup-close {
+        top: 14px;
+        right: 27px;
+    }
+    .city, .time {
+        padding: 0 0 24px 12px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .burger {
+        width: 48%;
+        height: 100%;
+    }
+    
+    .contact {
+        display: none;
+    }   
+    .scroll {
+        display: none;
+    }
+    .h2.h2-projects {
+        padding-bottom: 50px;
+        text-align: center;
+    }    
+    .imag img {
+        width: 364px;
+        height: 222px;
+    }
+    .img img {
+        width: 110px;
+        height: 79px;
+    }
+    .info-text {
+        max-width: 380px;
+        font-size: 14px;
+    }
+    .adaptive-block-item {
+        display: flex;
+    }
+    .item-adaptive {
+        width: 265px;
+        background-color: #313139;
+        padding: 18px 23px;
+        position: relative;
+        top: 3px;
+    }
+    .adaptive-block {
+        position: relative;
+    }
+    .adaptive-block-item {
+        display: flex;
+        margin-top: 23px;
+    }
+    .imag-house-adaptive  {
+        display: flex;
+    }
+    .imag-house-adaptive img {
+        width: 334px;
+        height: 301px;
+        display: flex;
+    }
+    .adaptive-block-circle {
+        display: flex;
+        position: relative;
+    }
+    .circle-adaptive {
+        display: flex;
+    }
+    .square {
+        position: relative;
+        display: flex;
+        width: 57px;
+        height: 57px;
+        background-color: #313139;
+        transform: rotate(-135deg);
+        left: 121px;
+    }
+    .block-p {
+        max-width: 240px;
+    }
+    .blocks {
+        display: none;
+    }
+    .block-first .circle-adaptive.circle-one:hover  {
+        display: flex;
+    }
+    .imag-house {
+        display: none;
+    }
+    .block-second {
+        display: none;
+    }
+    .color-circle {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+    }
+    .block-circle svg {
+        top: 31px;
+        right: 30px;
+        width: 54px;
+        height: 52px;
+    }
+    .block-circle {
+        width: 119px;
+        height: 119px;
+    }
+    .circle-three {
+        position: absolute;
+        top: -26px;
+        right: 21px;
+    }
+    .circle-two {
+        position: absolute;
+        top: -126px;
+        right: 69px;
+    }
+    .circle-one {
+        right: 97px;
+        bottom: 193px;
+    }
+    .circle-four {
+        position: absolute;
+        top: -214px;
+        right: -114px;
+    }
+    .circle-five {
+        position: absolute;
+        top: -137px;
+        right: -80px;
+    }
+    .color-circle {
+        display: flex;
+    }  
+    .h2.h2-steps {
+        padding: 82px 0 100px;
+        text-align: center;
+    }  
+    .steps {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .step {
+        position: relative;
+        display: flex;
+        padding-left: 5px;
+        box-sizing: border-box;
+        width: 279px; 
+    }
+    .step-svg svg {
+        left: 19px;
+    }
+    .step-number {
+        left: 1px;
+    }
+    .step-info {
+        padding: 0 0 34px 85px;
+    }
+    .step-p {
+        max-width: 275px;
+        font-size: 16px;
+    }
+    .step-adaptive svg {
+        left: 18px;
+    }
+    .number-adaptive {
+        left: -5px;
+    }
+    .photo-image img {
+        width: 376px;
+        height: 250px;
+    }
+    .description {
+        width: 128%;
+    }
+    .circle {
+        margin: 0 42px 40px 0;
+    }
+    .button {
+        padding: 16px 70px;
+    }
+    .buton .second-button {
+        padding: 17px 48px;
+    }
+    .p-info {
+        font-size: 11px;
+        line-height: 19px;
+    } 
+    .payment {
+        font-size: 15px;
+    }
+    .guarantees {
+        flex-direction: column;
+    }
+    .guarantee, .insurance {
+        padding: 20px 14px;
+        margin: 0 0 20px 0;
+        width: 305px;
+    }
+    .p-info {
+        max-width: 215px;
+        font-size: 14px;
+        line-height: 19px;
+    }
+    .bloks {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 44px;
+    }
+    .block-circle {
+        width: 100px;
+        height: 100px;
+    }
+    .block-circle svg {
+        width: 48px;
+        height: 53px;
+        top: 22px;
+        right: 24px;
+    }
+    .h3-block {
+        font-size: 11px;
+    }
+    .second-button.payment-btn {
+        margin-top: 54px;
+    }
+    .form-pfoto {
+        display: none;
+    }
+    .h2.form-h2 {
+        text-align: center;
+        padding-bottom: 33px;
+        line-height: 40px;
+        max-width: 450px;
+    }
+    .main-input {
+        padding: 18px 0 16px 21px;
+        font-size: 18px;
+        margin-bottom: 20px;
+        width: 358px;
+    }
+    .button.form-button {
+        padding: 18px 64px;
+    }
+    .map {
+        display: flex;
+        padding-top: 0;
+
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+    }
+    .h2.map-h2 {
+        text-align: center;
+    }
+    .map-text {
+        max-width: 291px;
+        font-size: 16px;
+        line-height: 21px;
+    }
+    .button.map-button {
+        padding: 19px 102px;
+    }
+    .footer .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .addres {
+        display: none;
+    }
+    .mesengers.footer-mesengers .instagram {
+        padding-right: 0px;
+    }    
+    .mesengers.footer-mesengers {
+        padding-top: 25px;
+    } 
+
+    .popup-form {
+        width: 385px;
+        height: 461px;
+    }
+    .popup-text {
+        width: 329px;
+        font-size: 13px;
+    }
+    .main-input {
+        padding: 16px 0 11px 18px;
+        width: 335px;
+    }
+    .button.popup-button {
+        padding: 15px 107px;
+    }
+    .checkbox-text {
+        font-size: 13px;
+        line-height: 15px;
+        max-width: 428px;
+    }
+     .checkbox-custom {
+        width: 39px;
+        height: 17px;
+    }
+    .popup-close {
+        top: 12px;
+        right: 4px;
+    }
+        
+}
+
+@media screen and (max-width: 424px) {
+    .container {
+        padding: 0 16px;
+    }
+    .header .container {
+        padding: 29px 16px 13px;
+    }  
+    .section-main .container {
+        padding: 178px 0 155px;
+    }
+    .section-h1 {
+        margin-bottom: 29px;
+        font-size: 29px;
+        line-height: 46px;
+    }
+    .section-h2 {
+        max-width: 290px;
+        font-size: 14px;
+        line-height: 18px;
+        margin-bottom: 27px;
+    }
+    .mesengers {
+        display: none;
+    }
+    .button {
+        font-size: 16px;
+        color: #25252d;
+        padding: 18px 43px;
+    }
+    .h2.h2-projects {
+        padding-bottom: 50px;
+        text-align: center;
+    }
+    .h2 {
+        text-align: center;
+    }
+    .imag img {
+        width: 320px;
+        height: 214px;
+    }
+    .img img {
+        width: 96px;
+        height: 75px;
+        margin-right: 8px;
+    }
+    .info-text {
+        max-width: 306px;
+        padding: 34px 0;
+        font-size: 14px;
+    }
+    .second-project {
+        flex-direction: column-reverse;
+        justify-content: center;
+    }
+    .bloks {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 44px;
+    }
+    .h2.adaptive-h2-build {
+        padding: 74px 3px;
+        text-align: center;
+    }
+    .adaptive-block {
+        position: relative;
+    }
+    .imag-house-adaptive  {
+        display: flex;
+    }
+    .imag-house-adaptive img {
+        width: 291px;
+        height: 263px;
+        display: flex;
+    }
+    .adaptive-block-circle {
+        display: flex;
+        position: relative;
+    }
+    .circle-two {
+        top: -111px;
+        right: 57px;
+    }
+    .circle-four {
+        top: -185px;
+        right: -100px;
+    }
+    .circle-one {
+        right: 88px;
+        bottom: 167px;
+    }
+    .circle-three {
+        top: -33px;
+        right: 17px;
+    }
+    .circle-five {
+        right: -73px;
+        top: -122px;
+    }
+    .color-circle {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+    }
+    .adaptive-block-item {
+        display: flex;
+        margin-top: 23px;
+    }
+    .item-adaptive {
+        width: 265px;
+        background-color: #313139;
+        padding: 18px 23px;
+        position: relative;
+        top: 3px;
+    }
+    .square {
+        position: absolute;
+        display: flex;
+        width: 57px;
+        height: 57px;
+        background-color: #313139;
+        transform: rotate(-135deg);
+        left: 137px;
+        left: 127px;
+    }
+    .block-circle {
+        width: 100px;
+        height: 100px;
+    }
+    .block-circle svg {
+        width: 48px;
+        height: 53px;
+        top: 22px;
+        right: 24px;
+    }
+    .block .block-info {
+        max-width: 222px;
+    }
+    
+    .imag-house {
+        display: none;
+    }
+    .block-second {
+        display: none;
+    }
+    .block-p {
+        max-width: 240px;
+    }
+    .blocks {
+        display: none;
+    }
+    .adaptive-block-item {
+        display: flex;
+    }
+    .block-first {
+        position: relative;
+        top: 108px;
+        right: 156px;
+    }
+    .buton .second-button {
+        padding: 15px 13px;
+    }
+    .block-first .circle-adaptive.circle-one:hover  {
+        display: flex;
+    }
+    .circle-adaptive {
+        display: flex;
+    }
+    .color-circle {
+        display: flex;
+    }
+    .h2.h2-steps {
+        padding: 82px 0 100px;
+        text-align: center;
+    }
+    .steps {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: left;
+    }
+    .step {
+        position: relative;
+        display: flex;
+        padding-left: 86px;
+        box-sizing: border-box;
+        width: 279px;
+    }
+    .step-info {
+        padding-left: 80px;
+    }
+    .step-p {
+        max-width: 275px;
+        font-size: 15px;
+        line-height: 32px;
+    }
+    .step-number {
+        left: -8px;
+    }
+    .step-svg svg {
+        left: 7px;
+    }
+    .step-info {
+        padding-left: 22px;
+    }
+    .h3.step-info-h3 {
+        font-size: 15px;
+    }
+    .mySwiper .swiper-button-prev, .mySwiper .swiper-button-next {
+        display: none;
+    }
+    .right span {
+        display: none;
+    }
+    .left {
+        padding-left: 12px;
+    }
+    .description {
+        justify-content: center;
+        width: 87%;
+    } 
+    .p {
+        font-size: 11px;
+    }
+    .adaptive-h2-guarantees {
+        text-align: center;
+        line-height: 40px;
+        padding: 90px 0 40px;
+    }
+    .payment {
+        font-size: 15px;
+    }
+    .p-info {
+        max-width: 215px;
+        font-size: 14px;
+        line-height: 19px;
+    }
+    .guarantees {
+        flex-direction: column;
+    }
+    .guarantee, .insurance {
+        padding: 20px 14px;
+        margin: 0 0 20px 0;
+        width: 305px;
+    }
+    .second-button.payment-btn {
+        margin-top: 54px;
+    }
+    .h2.form-h2 {
+        max-width: 270px;
+    }
+    .main-input {
+        width: 305px;
+    }
+    .footer {
+        padding-top: 50px;
+    }
+    .footer .container {
+        display: flex;
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .city {
+        padding-bottom: 17px;
+    }
+    .addres {
+        padding-bottom: 56px;
+        max-width: 247px;
+        font-size: 16px;
+    }
+    .contact.contact-footer {
+        display: block;
+        padding-bottom: 85px;
+    }
+    .burger {
+        width: 100%;
+        height: 100%;
+    }
+    .ready {
+        padding: 48px 29px;
+    }
+    .button.popup-button {
+        margin-bottom: 24px;
+        padding: 16px 104px;
+    }
+    .popup-text {
+        max-width: 298px;
+        font-size: 14px;
+        line-height: 20px;
+        margin: 54px 0 22px;
+        padding: 0;
+    }
+    .popup-close {
+        top: 3px;
+        right: 4px;
+    }
+    .checkbox-text {
+        font-size: 13px;
+        line-height: 15px;
+        max-width: 302px;
+    }
+    .popup-form {
+        width: 343px;
+        height: 461px;
+    }
+    .mesengers.footer-mesengers {
+        padding-top: 25px;
+    }
+    .circle {
+        margin: 0 28px 40px 0;
+    }
+}
+  
+@media screen and (max-width: 374px) {
+    .container {
+        padding: 0 16px;
+    }
+    .section-h1 {
+        font-size: 26px;
+        max-width: 300px;
+        margin-bottom: 25px;
+        line-height: 32px;
+    }
+    .section-main .container {
+        padding: 145px 0 0;
+    }
+    .button {
+        font-size: 14px;
+        padding: 16px 51px;
+    }
+    .h2.h2-projects {
+        text-align: start;
+    }
+    .projects {
+        padding: 0;
+    }
+    .images {
+        padding: 0;
+    }
+    .imag img {
+        width: 290px;
+        height: 184px;
+    }
+    .img img {
+        width: 87px;
+        height: 66px; 
+        margin-right: 7px;
+    }
+    .info-text {
+        max-width: 285px;
+        padding: 34px 0;
+    }
+    .info-adaptive-h3 {
+        display: flex;
+    } 
+    .first-project {
+        align-items: start;
+    }
+    .second-project {
+        align-items: start;
+    }
+    .h2.adaptive-h2-build {
+        padding: 90px 3px 50px;
+        text-align: center;
+        font-size: 28px;
+    }
+    .imag-house-adaptive  {
+        display: flex;
+    }
+    .imag-house-adaptive img {
+        width: 291px;
+        height: 263px;
+        display: flex;
+    }
+    .adaptive-block-circle {
+        display: flex;
+        position: relative;
+    }
+    .adaptive-block {
+        position: relative;
+    }
+    .adaptive-block-item {
+        display: flex;
+        margin-top: 23px;
+    }
+    .square {
+        left: 105px;
+    }
+    .imag-house {
+        display: none;
+    }
+    .block-second {
+        display: none;
+    }
+    .block-first {
+        position: relative;
+        top: 108px;
+        right: 156px;
+    }
+    .circle-three {
+        top: -25px;
+        right: 18px;
+    }
+    .circle-two {
+        top: -112px;
+        right: 56px;
+    }
+    .circle-one {
+        right: 87px;
+        bottom: 163px;
+    }
+    .circle-five {
+        right: -71px;
+        top: -120px;
+    }
+    .circle-four {
+        top: -187px;
+        right: -100px;
+    }
+    .popup-form {
+        width: 328px;
+        height: 450px;
+    }
+    .blocks {
+        display: none;
+    }
+    .adaptive-block-item {
+        display: flex;
+    }
+    .item-adaptive {
+        width: 265px;
+        background-color: #313139;
+        padding: 18px 23px;
+        position: relative;
+        top: 3px;
+    }
+    .h2.h2-steps {
+        padding: 80px 0 100px;
+        text-align: center;
+    }
+    .step {
+        position: relative;
+        display: flex;
+        padding-left: 79px;
+        box-sizing: border-box;
+        width: 279px;
+    }
+    .step-p {
+        max-width: 194px;
+    }
+    .photo-image img {
+        width: 314px;
+        height: 247px;
+    }
+    .description {
+        width: 98%;
+    }
+    .guarantee, .insurance {
+        width: 290px;
+    }
+    .main-input {
+        padding: 18px 0 16px 21px;
+        font-size: 18px;
+        margin-bottom: 20px;
+        width: 272px;
+    }
+    .checkbox-text {
+        max-width: 220px;
+    }
+    .circle {
+        margin: 0 20px 32px 0;
+    }
+    .contact-footer {
+        display: flex;
+    }
+}
